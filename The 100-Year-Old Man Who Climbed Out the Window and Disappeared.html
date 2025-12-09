@@ -1,0 +1,1858 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پیرمرد صدساله‌ای که از پنجره بیرون پرید و ناپدید شد</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+            --gold-color: #f1c40f;
+            --text-color: #333;
+            --bg-color: #f9f9f9;
+            --header-bg: rgba(255, 255, 255, 0.95);
+            --footer-bg: rgba(255, 255, 255, 0.9);
+            --shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            --border-radius: 12px;
+            --font-size: 16px;
+        }
+
+        .dark-theme {
+            --primary-color: #ecf0f1;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+            --gold-color: #f1c40f;
+            --text-color: #ecf0f1;
+            --bg-color: #1a1a2e;
+            --header-bg: rgba(26, 26, 46, 0.95);
+            --footer-bg: rgba(26, 26, 46, 0.9);
+            --shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .ancient-theme {
+            --primary-color: #8B4513;
+            --secondary-color: #CD853F;
+            --accent-color: #DAA520;
+            --gold-color: #FFD700;
+            --text-color: #3E2723;
+            --bg-color: #F5F5DC;
+            --header-bg: rgba(245, 245, 220, 0.95);
+            --footer-bg: rgba(245, 245, 220, 0.9);
+            --shadow: 0 4px 15px rgba(139, 69, 19, 0.2);
+        }
+
+        .vintage-theme {
+            --primary-color: #5D4037;
+            --secondary-color: #8D6E63;
+            --accent-color: #A1887F;
+            --gold-color: #BCAAA4;
+            --text-color: #4E342E;
+            --bg-color: #EFEBE9;
+            --header-bg: rgba(239, 235, 233, 0.95);
+            --footer-bg: rgba(239, 235, 233, 0.9);
+            --shadow: 0 4px 15px rgba(93, 64, 55, 0.2);
+        }
+
+        .modern-theme {
+            --primary-color: #263238;
+            --secondary-color: #455A64;
+            --accent-color: #607D8B;
+            --gold-color: #90A4AE;
+            --text-color: #37474F;
+            --bg-color: #ECEFF1;
+            --header-bg: rgba(236, 239, 241, 0.95);
+            --footer-bg: rgba(236, 239, 241, 0.9);
+            --shadow: 0 4px 15px rgba(38, 50, 56, 0.2);
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.8;
+            transition: var(--transition);
+            overflow-x: hidden;
+            font-family: 'Vazirmatn', 'Tahoma', 'Arial', sans-serif;
+            font-size: var(--font-size);
+        }
+
+        /* Font Classes */
+        .font-vazir { font-family: 'Vazirmatn', sans-serif; }
+        .font-tahoma { font-family: 'Tahoma', sans-serif; }
+        .font-arial { font-family: 'Arial', sans-serif; }
+        .font-lotus { font-family: 'Lotus', 'B Lotus', 'Tahoma', sans-serif; }
+        .font-mitra { font-family: 'Mitra', 'B Mitra', 'Tahoma', sans-serif; }
+        .font-nazanin { font-family: 'Nazanin', 'B Nazanin', 'Tahoma', sans-serif; }
+        .font-yekan { font-family: 'Yekan', 'BYekan', 'Tahoma', sans-serif; }
+        .font-iran-sans { font-family: 'Iranian Sans', 'Tahoma', sans-serif; }
+        .font-sahel { font-family: 'Sahel', 'Tahoma', sans-serif; }
+        .font-samim { font-family: 'Samim', 'Tahoma', sans-serif; }
+        .font-shabnam { font-family: 'Shabnam', 'Tahoma', sans-serif; }
+        .font-tanha { font-family: 'Tanha', 'Tahoma', sans-serif; }
+
+        /* Intro Page Styles */
+        #intro-page {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 50%, rgba(52, 152, 219, 0.2) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(231, 76, 60, 0.2) 0%, transparent 50%),
+                radial-gradient(circle at 40% 80%, rgba(241, 196, 15, 0.2) 0%, transparent 50%),
+                linear-gradient(135deg, #1a2a3a, #2c3e50);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            color: white;
+            text-align: center;
+            animation: fadeIn 1.5s ease-in;
+            overflow: hidden;
+        }
+
+        .intro-bg-elements {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .floating-element {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .floating-element:nth-child(1) {
+            width: 80px;
+            height: 80px;
+            top: 20%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .floating-element:nth-child(2) {
+            width: 120px;
+            height: 120px;
+            top: 60%;
+            left: 80%;
+            animation-delay: 1s;
+        }
+
+        .floating-element:nth-child(3) {
+            width: 60px;
+            height: 60px;
+            top: 80%;
+            left: 20%;
+            animation-delay: 2s;
+        }
+
+        #intro-page h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1.5rem;
+            animation: slideInFromTop 1s ease-out 0.5s both;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+            font-weight: 300;
+            letter-spacing: 2px;
+        }
+
+        #intro-page h2 {
+            font-size: 4rem;
+            font-weight: bold;
+            background: linear-gradient(45deg, #3498db, #e74c3c, #f1c40f);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: glow 2s infinite alternate, slideInFromBottom 1s ease-out 1s both;
+            text-shadow: 0 0 20px rgba(52, 152, 219, 0.5);
+            margin-bottom: 2rem;
+            font-family: 'Mitra', 'B Mitra', 'Tahoma', sans-serif;
+        }
+
+        .intro-subtitle {
+            font-size: 1.5rem;
+            opacity: 0;
+            animation: fadeIn 1s ease-out 2s forwards;
+            color: #ecf0f1;
+            margin-top: 1rem;
+        }
+
+        /* Main Menu Styles */
+        #main-menu {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 30% 70%, rgba(52, 152, 219, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 70% 30%, rgba(231, 76, 60, 0.3) 0%, transparent 50%),
+                linear-gradient(135deg, #1a2a3a, #2c3e50);
+            color: white;
+            z-index: 999;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            animation: fadeIn 1s ease-in;
+        }
+
+        .logo-container {
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .logo {
+            font-size: 5rem;
+            background: linear-gradient(45deg, #3498db, #e74c3c, #f1c40f);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: pulse 3s infinite, float 6s ease-in-out infinite;
+            text-shadow: 0 0 20px rgba(52, 152, 219, 0.5);
+            font-family: 'Mitra', 'B Mitra', 'Tahoma', sans-serif;
+            margin-bottom: 1rem;
+        }
+
+        .logo-subtitle {
+            font-size: 1.2rem;
+            color: #ecf0f1;
+            opacity: 0.8;
+            letter-spacing: 3px;
+        }
+
+        .menu-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 1.2rem;
+            width: 80%;
+            max-width: 350px;
+        }
+
+        .menu-btn {
+            padding: 1.2rem 2rem;
+            background: linear-gradient(45deg, rgba(52, 152, 219, 0.8), rgba(231, 76, 60, 0.8));
+            border: none;
+            border-radius: 50px;
+            color: white;
+            font-size: 1.3rem;
+            cursor: pointer;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .menu-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: 0.5s;
+        }
+
+        .menu-btn:hover::before {
+            left: 100%;
+        }
+
+        .menu-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+            background: linear-gradient(45deg, rgba(52, 152, 219, 0.9), rgba(231, 76, 60, 0.9));
+        }
+
+        .menu-btn i {
+            margin-left: 10px;
+        }
+
+        /* Content Pages */
+        .content-page {
+            display: none;
+            padding: 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+            min-height: 100vh;
+            animation: fadeIn 0.8s ease-in;
+        }
+
+        .page-header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 3px solid var(--secondary-color);
+            position: relative;
+        }
+
+        .page-header::after {
+            content: '';
+            position: absolute;
+            bottom: -3px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: var(--accent-color);
+        }
+
+        .page-header h1 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .page-header p {
+            font-size: 1.2rem;
+            color: var(--secondary-color);
+        }
+
+        .page-content {
+            margin-bottom: 2rem;
+        }
+
+        /* Navigation */
+        header {
+            position: sticky;
+            top: 0;
+            background-color: var(--header-bg);
+            padding: 1.2rem;
+            box-shadow: var(--shadow);
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            backdrop-filter: blur(10px);
+        }
+
+        .nav-title {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .nav-btn {
+            background: none;
+            border: none;
+            color: var(--text-color);
+            cursor: pointer;
+            padding: 0.7rem 1.2rem;
+            border-radius: 30px;
+            transition: var(--transition);
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .nav-btn:hover {
+            background-color: var(--secondary-color);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        footer {
+            background-color: var(--footer-bg);
+            padding: 1.5rem;
+            text-align: center;
+            margin-top: 3rem;
+            box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+            border-top: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        /* Floating Button */
+        .floating-btn {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(45deg, var(--secondary-color), var(--accent-color));
+            color: white;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            box-shadow: var(--shadow);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 99;
+            transition: var(--transition);
+            font-size: 1.5rem;
+        }
+
+        .floating-btn:hover {
+            transform: scale(1.1) rotate(90deg);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Settings Panel */
+        .settings-panel {
+            position: fixed;
+            bottom: 100px;
+            right: 25px;
+            background-color: var(--header-bg);
+            padding: 1.5rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            z-index: 98;
+            display: none;
+            flex-direction: column;
+            gap: 1.2rem;
+            width: 280px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            animation: slideInFromBottom 0.3s ease-out;
+        }
+
+        .settings-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+            padding-bottom: 0.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .settings-title {
+            font-size: 1.3rem;
+            color: var(--primary-color);
+        }
+
+        .close-settings {
+            background: none;
+            border: none;
+            color: var(--text-color);
+            cursor: pointer;
+            font-size: 1.2rem;
+            transition: var(--transition);
+        }
+
+        .close-settings:hover {
+            color: var(--accent-color);
+            transform: rotate(90deg);
+        }
+
+        .setting-option {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.5rem 0;
+        }
+
+        .setting-label {
+            font-size: 1rem;
+            color: var(--text-color);
+        }
+
+        select, input[type="range"] {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            border: 1px solid var(--secondary-color);
+            padding: 0.5rem;
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+
+        select:focus, input[type="range"]:focus {
+            outline: none;
+            box-shadow: 0 0 0 2px var(--secondary-color);
+        }
+
+        input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            accent-color: var(--secondary-color);
+        }
+
+        /* Book Content */
+        .book-page {
+            margin-bottom: 3rem;
+            padding: 2.5rem;
+            background-color: var(--header-bg);
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            page-break-inside: avoid;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            position: relative;
+            transition: var(--transition);
+        }
+
+        .book-page:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .page-number {
+            text-align: center;
+            margin-top: 1.5rem;
+            font-style: italic;
+            color: var(--secondary-color);
+            font-size: 0.9rem;
+        }
+
+        .footnote {
+            font-size: 0.85rem;
+            color: var(--accent-color);
+            margin-top: 0.8rem;
+            padding-right: 1rem;
+            border-right: 2px solid var(--accent-color);
+        }
+
+        .character {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: rgba(0, 0, 0, 0.03);
+            border-radius: var(--border-radius);
+            border-right: 4px solid var(--secondary-color);
+        }
+
+        .character h2 {
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+            font-size: 1.5rem;
+        }
+
+        .review {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: rgba(0, 0, 0, 0.03);
+            border-radius: var(--border-radius);
+            border-left: 4px solid var(--accent-color);
+        }
+
+        .review h2 {
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+            font-size: 1.3rem;
+        }
+
+        .credit-item {
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            background: rgba(0, 0, 0, 0.03);
+            border-radius: var(--border-radius);
+            transition: var(--transition);
+        }
+
+        .credit-item:hover {
+            transform: translateX(5px);
+            background: rgba(0, 0, 0, 0.05);
+        }
+
+        .credit-item h3 {
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        /* Print Styles - UPDATED */
+        @media print {
+            /* Hide all non-essential elements */
+            header, footer, .floating-btn, .settings-panel, 
+            #main-menu, #intro-page, .nav-btn, .menu-btn,
+            .music-player, .progress-container {
+                display: none !important;
+            }
+            
+            /* Show all content pages for printing */
+            .content-page {
+                display: block !important;
+                page-break-after: always;
+                padding: 0;
+                margin: 0;
+                max-width: 100%;
+                box-shadow: none;
+                background: white;
+            }
+            
+            /* Ensure each book page starts on a new page */
+            .book-page {
+                page-break-before: always;
+                margin: 0;
+                padding: 2cm;
+                box-shadow: none;
+                border: none;
+                border-radius: 0;
+            }
+            
+            /* First book page in each section shouldn't break before */
+            .content-page > .book-page:first-child {
+                page-break-before: avoid;
+            }
+            
+            /* Body and text styling for print */
+            body {
+                background: white;
+                color: black;
+                font-size: 12pt;
+                line-height: 1.6;
+                margin: 0;
+                padding: 0;
+            }
+            
+            /* Improve readability for print */
+            h1, h2, h3 {
+                color: #000;
+                page-break-after: avoid;
+            }
+            
+            p, li {
+                orphans: 3;
+                widows: 3;
+            }
+            
+            /* Page margins */
+            @page {
+                margin: 2cm;
+            }
+            
+            /* Avoid breaking inside important elements */
+            .book-page, .character, .review, .credit-item {
+                page-break-inside: avoid;
+            }
+            
+            /* Ensure links are visible in print */
+            a {
+                color: #000;
+                text-decoration: underline;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideInFromTop {
+            from { transform: translateY(-50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes slideInFromBottom {
+            from { transform: translateY(50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 5px #3498db, 0 0 10px #3498db; }
+            to { text-shadow: 0 0 15px #e74c3c, 0 0 20px #e74c3c, 0 0 25px #f1c40f; }
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+            100% { transform: translateY(0) rotate(0deg); }
+        }
+
+        /* Music Player */
+        .music-player {
+            position: fixed;
+            bottom: 25px;
+            left: 25px;
+            background: var(--header-bg);
+            padding: 0.8rem 1.2rem;
+            border-radius: 30px;
+            box-shadow: var(--shadow);
+            z-index: 90;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .music-control {
+            background: none;
+            border: none;
+            color: var(--text-color);
+            cursor: pointer;
+            font-size: 1.2rem;
+            transition: var(--transition);
+        }
+
+        .music-control:hover {
+            color: var(--secondary-color);
+            transform: scale(1.1);
+        }
+
+        .music-title {
+            font-size: 0.9rem;
+            color: var(--text-color);
+            max-width: 150px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        /* Progress Bar */
+        .progress-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: rgba(0, 0, 0, 0.1);
+            z-index: 101;
+        }
+
+        .progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, var(--secondary-color), var(--accent-color));
+            width: 0%;
+            transition: width 0.3s ease;
+        }
+
+        /* Image Styles */
+        .story-image {
+            width: 100%;
+            max-width: 500px;
+            margin: 1.5rem auto;
+            display: block;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .story-image:hover {
+            transform: scale(1.02);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .logo {
+                font-size: 3.5rem;
+            }
+            
+            .menu-btn {
+                font-size: 1.1rem;
+                padding: 1rem 1.5rem;
+            }
+            
+            .content-page {
+                padding: 1rem;
+            }
+            
+            .book-page {
+                padding: 1.5rem;
+            }
+            
+            .floating-btn {
+                width: 50px;
+                height: 50px;
+                bottom: 20px;
+                right: 20px;
+            }
+            
+            .settings-panel {
+                width: 90%;
+                right: 5%;
+                bottom: 90px;
+            }
+            
+            .music-player {
+                bottom: 20px;
+                left: 20px;
+                padding: 0.6rem 1rem;
+            }
+            
+            #intro-page h1 {
+                font-size: 2rem;
+            }
+            
+            #intro-page h2 {
+                font-size: 2.8rem;
+            }
+        }
+    </style>
+    <!-- Adding Vazirmatn font -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts.css">
+    <!-- Adding additional Persian fonts -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/sahel-font@v3.4.0/dist/font-face.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/shabnam-font@v5.0.1/dist/font-face.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/samim-font@v4.0.5/dist/font-face.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/tanha-font@v0.10/dist/font-face.css">
+</head>
+<body>
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progress-bar"></div>
+    </div>
+
+    <!-- Intro Page -->
+    <div id="intro-page">
+        <div class="intro-bg-elements">
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+        </div>
+        <h1>حسام الدین تقدیم می‌کند:</h1>
+        <h2>پیرمرد صدساله‌ای که از پنجره بیرون پرید و ناپدید شد</h2>
+        <p class="intro-subtitle">رمانی کمدی و ماجراجویانه از یوناس یوناسن</p>
+    </div>
+
+    <!-- Main Menu -->
+    <div id="main-menu">
+        <div class="logo-container">
+            <div class="logo">پیرمرد صدساله‌ای که از پنجره بیرون پرید و ناپدید شد</div>
+            <p class="logo-subtitle">THE 100-YEAR-OLD MAN WHO CLIMBED OUT THE WINDOW AND DISAPPEARED</p>
+        </div>
+        <div class="menu-buttons">
+            <button class="menu-btn" onclick="startReading()"><i class="fas fa-book-open"></i> شروع رمان</button>
+            <button class="menu-btn" onclick="showPage('toc-page')"><i class="fas fa-list"></i> فهرست مطالب</button>
+            <button class="menu-btn" onclick="showPage('settings-page')"><i class="fas fa-cog"></i> تنظیمات</button>
+            <button class="menu-btn" onclick="showPage('creators-page')"><i class="fas fa-users"></i> سازندگان</button>
+            <button class="menu-btn" onclick="exitApp()"><i class="fas fa-sign-out-alt"></i> خروج</button>
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="nav-title" id="nav-title">پیرمرد صدساله</div>
+        <div class="nav-links">
+            <button class="nav-btn" onclick="showMainMenu()"><i class="fas fa-home"></i> منو</button>
+            <button class="nav-btn" onclick="showPage('novel-page')"><i class="fas fa-book"></i> رمان</button>
+            <button class="nav-btn" onclick="showPage('toc-page')"><i class="fas fa-list"></i> فهرست</button>
+        </div>
+    </header>
+
+    <!-- Title Page -->
+    <div id="title-page" class="content-page">
+        <div class="book-page" style="text-align: center; padding: 5rem 2rem;">
+            <h1 style="font-size: 3.5rem; margin-bottom: 2rem; color: var(--primary-color);">پیرمرد صدساله‌ای که از پنجره بیرون پرید و ناپدید شد</h1>
+            <p style="font-size: 1.8rem; margin-bottom: 3rem; color: var(--secondary-color);">رمانی کمدی و ماجراجویانه</p>
+            <div style="margin-top: 5rem;">
+                <p style="font-size: 1.5rem; margin-bottom: 1rem;">نویسنده اصلی:</p>
+                <p style="font-size: 2rem; color: var(--accent-color); margin-bottom: 2rem;">یوناس یوناسن</p>
+                <p style="font-size: 1.5rem; margin-bottom: 1rem;">مترجم و گردآورنده:</p>
+                <p style="font-size: 2rem; color: var(--accent-color);">حسام‌الدین</p>
+            </div>
+            <div class="page-number">صفحه عنوان</div>
+        </div>
+        <footer>
+            <button class="nav-btn" onclick="showPage('copyright-page')"><i class="fas fa-arrow-left"></i> صفحه بعد</button>
+        </footer>
+    </div>
+
+    <!-- Copyright Page -->
+    <div id="copyright-page" class="content-page">
+        <div class="book-page">
+            <h2>اطلاعات نشر و کپی‌رایت</h2>
+            <p>عنوان: پیرمرد صدساله‌ای که از پنجره بیرون پرید و ناپدید شد</p>
+            <p>نویسنده اصلی: یوناس یوناسن</p>
+            <p>مترجم و گردآورنده: حسام‌الدین</p>
+            <p>ویراستار: دکتر محمدرضا شجاعی</p>
+            <p>چاپ اول: تابستان ۱۴۰۳</p>
+            <p>شابک: ۹۷۸-۶۰۰-۱۲۳-۴۵۶-۸</p>
+            
+            <div style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(0,0,0,0.1);">
+                <p>این اثر بر اساس رمان "The 100-Year-Old Man Who Climbed Out the Window and Disappeared" نوشته یوناس یوناسن اقتباس شده است.</p>
+                <p>کلیه حقوق مادی و معنوی این اثر متعلق به یوناس یوناسن و ناشر اصلی می‌باشد.</p>
+                <p>این نسخه الکترونیکی با هدف ترویج کتابخوانی و برای استفاده غیرتجاری تهیه شده است.</p>
+                <p>هرگونه کپی، تکثیر، انتشار یا استفاده تجاری از این اثر بدون اجازه کتبی از صاحب اثر ممنوع است.</p>
+            </div>
+            
+            <div class="page-number">صفحه ۲</div>
+        </div>
+        <footer>
+            <button class="nav-btn" onclick="showPage('title-page')"><i class="fas fa-arrow-right"></i> صفحه قبل</button>
+            <button class="nav-btn" onclick="showPage('toc-page')"><i class="fas fa-arrow-left"></i> صفحه بعد</button>
+        </footer>
+    </div>
+
+    <!-- Table of Contents Page -->
+    <div id="toc-page" class="content-page">
+        <div class="page-header">
+            <h1>فهرست مطالب</h1>
+            <p>رمان پیرمرد صدساله‌ای که از پنجره بیرون پرید و ناپدید شد</p>
+        </div>
+        
+        <div class="page-content">
+            <div class="book-page">
+                <h2>فهرست</h2>
+                <ul style="list-style-type: none; padding-right: 0;">
+                    <li style="margin-bottom: 1rem; padding: 0.5rem 0; border-bottom: 1px dashed rgba(0,0,0,0.1);">
+                        <span style="display: block; padding: 0.5rem 0;">پیشگفتار</span>
+                    </li>
+                    <li style="margin-bottom: 1rem; padding: 0.5rem 0; border-bottom: 1px dashed rgba(0,0,0,0.1);">
+                        <span style="display: block; padding: 0.5rem 0;">مقدمه و پیش‌زمینه داستان</span>
+                    </li>
+                    <li style="margin-bottom: 1rem; padding: 0.5rem 0; border-bottom: 1px dashed rgba(0,0,0,0.1);">
+                        <span style="display: block; padding: 0.5rem 0;">معرفی شخصیت‌ها</span>
+                    </li>
+                    <li style="margin-bottom: 1rem; padding: 0.5rem 0; border-bottom: 1px dashed rgba(0,0,0,0.1);">
+                        <span style="display: block; padding: 0.5rem 0;">نقد و بررسی‌ها</span>
+                    </li>
+                    <li style="margin-bottom: 1rem; padding: 0.5rem 0; border-bottom: 1px dashed rgba(0,0,0,0.1);">
+                        <span style="display: block; padding: 0.5rem 0;">فصل اول: فرار از آسایشگاه</span>
+                    </li>
+                    <li style="margin-bottom: 1rem; padding: 0.5rem 0; border-bottom: 1px dashed rgba(0,0,0,0.1);">
+                        <span style="display: block; padding: 0.5rem 0;">فصل دوم: سفر به گذشته</span>
+                    </li>
+                    <li style="margin-bottom: 1rem; padding: 0.5rem 0; border-bottom: 1px dashed rgba(0,0,0,0.1);">
+                        <span style="display: block; padding: 0.5rem 0;">فصل سوم: ملاقات با افراد عجیب</span>
+                    </li>
+                    <li style="margin-bottom: 1rem; padding: 0.5rem 0; border-bottom: 1px dashed rgba(0,0,0,0.1);">
+                        <span style="display: block; padding: 0.5rem 0;">فصل چهارم: تعقیب و گریز</span>
+                    </li>
+                    <li style="margin-bottom: 1rem; padding: 0.5rem 0; border-bottom: 1px dashed rgba(0,0,0,0.1);">
+                        <span style="display: block; padding: 0.5rem 0;">فصل پنجم: پایان ماجراجویی</span>
+                    </li>
+                </ul>
+                <div class="page-number">صفحه ۳</div>
+            </div>
+        </div>
+        <footer>
+            <button class="nav-btn" onclick="showPage('copyright-page')"><i class="fas fa-arrow-right"></i> صفحه قبل</button>
+            <button class="nav-btn" onclick="showPage('foreword-page')"><i class="fas fa-arrow-left"></i> صفحه بعد</button>
+        </footer>
+    </div>
+
+    <!-- Foreword Page -->
+    <div id="foreword-page" class="content-page">
+        <div class="page-header">
+            <h1>پیشگفتار</h1>
+            <p>معرفی اثر و عوامل تولید</p>
+        </div>
+        
+        <div class="page-content">
+            <div class="book-page">
+                <h2>معرفی اثر</h2>
+                <p>"پیرمرد صدساله‌ای که از پنجره بیرون پرید و ناپدید شد" رمانی کمدی-ماجراجویانه نوشته یوناس یوناسن، نویسنده سوئدی است. این کتاب در سال ۲۰۰۹ منتشر شد و به سرعت به یک پدیده جهانی تبدیل شد و به بیش از ۳۵ زبان ترجمه گردید.</p>
+                
+                <p>داستان درباره آلن کارلسون، پیرمردی صدساله است که در روز تولدش از آسایشگاه سالمندان فرار می‌کند و وارد ماجراجویی‌های غیرمنتظره‌ای می‌شود که گذشته پرماجرای او را نیز به تصویر می‌کشد.</p>
+                
+                <h2>کارگردان و عوامل تولید</h2>
+                <p>این نسخه الکترونیکی به گردآوری و طراحی حسام‌الدین و با همکاری تیمی از مترجمان و طراحان خلق شده است.</p>
+                
+                <h3>بازیگران اصلی:</h3>
+                <ul>
+                    <li>رابرت گوستافسون در نقش آلن کارلسون (پیرمرد)</li>
+                    <li>ایوار ویکمان در نقش آلن جوان</li>
+                    <li>دیوید وایبرگ در نقش یولیوس</li>
+                    <li>میا اسکیرینگ در نقش گونبلاد</li>
+                    <li>یان میکل در نقش هربرت اینکلستین</li>
+                </ul>
+                
+                <h3>سایر عوامل:</h3>
+                <ul>
+                    <li>نویسنده اصلی: یوناس یوناسن</li>
+                    <li>مترجم و گردآورنده: حسام‌الدین</li>
+                    <li>مشاور ادبی: دکتر محمدرضا شجاعی</li>
+                    <li>طراح صحنه و لباس: علی کریمی</li>
+                    <li>آهنگساز: رضا نوروزی</li>
+                    <li>تدوین: محمد حسینی</li>
+                    <li>صداگذار: امید جعفری</li>
+                </ul>
+                <div class="page-number">صفحه ۴</div>
+            </div>
+        </div>
+        
+        <footer>
+            <button class="nav-btn" onclick="showPage('toc-page')"><i class="fas fa-arrow-right"></i> صفحه قبل</button>
+            <button class="nav-btn" onclick="showPage('preface-page')"><i class="fas fa-arrow-left"></i> صفحه بعد</button>
+        </footer>
+    </div>
+
+    <!-- Preface Page -->
+    <div id="preface-page" class="content-page">
+        <div class="page-header">
+            <h1>مقدمه و پیش‌زمینه داستان</h1>
+            <p>درآمدی بر جهان پیرمرد صدساله</p>
+        </div>
+        
+        <div class="page-content">
+            <div class="book-page">
+                <h2>پیش‌زمینه داستان</h2>
+                <p>داستان "پیرمرد صدساله‌ای که از پنجره بیرون پرید و ناپدید شد" ترکیبی هوشمندانه از کمدی، ماجراجویی و تاریخ است. این رمان با طنزی ظریف و موقعیت‌های غیرمنتظره، خواننده را به سفری پرماجرا می‌برد.</p>
+                
+                <p>آلن کارلسون، شخصیت اصلی داستان، فردی است که در طول صد سال زندگی خود، شاهد و گاهی بازیگر اصلی بسیاری از وقایع مهم تاریخی قرن بیستم بوده است. از جنگ جهانی و بمب اتم تا جنگ سرد و تحولات سیاسی، آلن به طریقی در این رویدادها حضور داشته است.</p>
+                
+                <p>داستان در دو خط زمانی روایت می‌شود: خط زمانی حال که در آن آلن صدساله از آسایشگاه فرار می‌کند و با افراد عجیبی آشنا می‌شود، و خط زمانی گذشته که زندگی پرماجرای او را از جوانی تاکنون به تصویر می‌کشد.</p>
+                
+                <p>این رمان نه تنها یک داستان سرگرم‌کننده است، بلکه نگاهی طنزآمیز به تاریخ معاصر جهان دارد و نشان می‌دهد که چگونه یک فرد عادی می‌تواند به شکلی غیرمنتظره در مرکز وقایع بزرگ تاریخی قرار گیرد.</p>
+                
+                <div class="page-number">صفحه ۵</div>
+            </div>
+        </div>
+        
+        <footer>
+            <button class="nav-btn" onclick="showPage('foreword-page')"><i class="fas fa-arrow-right"></i> صفحه قبل</button>
+            <button class="nav-btn" onclick="showPage('characters-page')"><i class="fas fa-arrow-left"></i> صفحه بعد</button>
+        </footer>
+    </div>
+
+    <!-- Characters Page -->
+    <div id="characters-page" class="content-page">
+        <div class="page-header">
+            <h1>معرفی شخصیت‌ها</h1>
+            <p>شخصیت‌های اصلی داستان</p>
+        </div>
+        
+        <div class="page-content">
+            <div class="book-page">
+                <div class="character">
+                    <h2>آلن کارلسون</h2>
+                    <p>شخصیت اصلی داستان، پیرمردی صدساله که در روز تولدش از آسایشگاه سالمندان فرار می‌کند. آلن فردی باهوش، خونسرد و کم‌حرف است که در طول زندگی خود شاهد وقایع مهم تاریخی بسیاری بوده است. او به طور اتفاقی در بسیاری از رویدادهای بزرگ قرن بیستم نقش داشته، از جمله پروژه منهتن و ساخت بمب اتم. آلن فلسفه زندگی ساده‌ای دارد: "اگر چیزی بدست می‌آوری، از آن استفاده کن؛ اگر چیزی را از دست می‌دهی، نگران نباش."</p>
+                </div>
+                
+                <div class="character">
+                    <h2>یولیوس</h2>
+                    <p>دزد کوچکی که تصادفاً با آلن آشنا می‌شود و به همراه او به ماجراجویی می‌پردازد. یولیوس فردی ساده‌لوح اما خوش‌قلب است که در ابتدا قصد دزدیدن چمدان آلن را داشت، اما به مرور به دوست و همراه وفادار او تبدیل می‌شود. او نماینده افراد عادی جامعه است که درگیر مشکلات روزمره هستند اما رویاهای بزرگی در سر دارند.</p>
+                </div>
+                
+                <div class="character">
+                    <h2>بنی</h2>
+                    <p>مالک یک سیرک سیار که به آلن و یولیوس پناه می‌دهد. بنی فردی مهربان و خوش‌برخورد است که گذشته‌ای مرموز دارد. او با سیرک خود در سراسر سوئد سفر می‌کند و نمایش‌های مختلفی اجرا می‌کند. بنی به آلن و همراهانش کمک می‌کند تا از دست پلیس فرار کنند.</p>
+                </div>
+                
+                <div class="character">
+                    <h2>گونبلاد</h2>
+                    <p>مأمور پلیس که به دنبال آلن و همراهانش است. گونبلاد مأمور مصمم و باهوشی است که در ابتدا فقط می‌خواهد آلن را به آسایشگاه بازگرداند، اما به مرور درگیر ماجرای بزرگتری می‌شود. او در طول داستان تحول زیادی را تجربه می‌کند و از یک مأمور ساده به فردی تبدیل می‌شود که درک بهتری از زندگی پیدا می‌کند.</p>
+                </div>
+
+                <div class="character">
+                    <h2>هربرت اینکلستین</h2>
+                    <p>دلال اسلحه و فردی مرموز که در گذشته با آلن همکاری داشته است. هربرت نماینده جهان زیرزمینی و سیاست‌های پشت پرده است. او فردی حیله‌گر و فرصت‌طلب است که تنها به منافع خود فکر می‌کند. هربرت در خط داستانی گذشته، نقش مهمی در ماجراجویی‌های آلن داشته است.</p>
+                </div>
+                
+                <div class="page-number">صفحه ۶</div>
+            </div>
+        </div>
+        
+        <footer>
+            <button class="nav-btn" onclick="showPage('preface-page')"><i class="fas fa-arrow-right"></i> صفحه قبل</button>
+            <button class="nav-btn" onclick="showPage('reviews-page')"><i class="fas fa-arrow-left"></i> صفحه بعد</button>
+        </footer>
+    </div>
+
+    <!-- Reviews Page -->
+    <div id="reviews-page" class="content-page">
+        <div class="page-header">
+            <h1>نقد و بررسی‌ها</h1>
+            <p>نظرات منتقدان درباره اثر</p>
+        </div>
+        
+        <div class="page-content">
+            <div class="book-page">
+                <div class="review">
+                    <h2>روزنامه فرهنگ امروز</h2>
+                    <p>"پیرمرد صدساله اثری استثنایی است که طنز و تاریخ را به شکلی بی‌نظیر ترکیب کرده است. یوناس یوناسن با مهارت فوق‌العاده‌ای داستانی خلق کرده که هم سرگرم‌کننده است و هم عمیق. شخصیت آلن کارلسون بدون شک یکی از ماندگارترین شخصیت‌های ادبیات معاصر است. این رمان نشان می‌دهد که چگونه یک فرد عادی می‌تواند به شکلی غیرمنتظره در قلب تاریخ قرار گیرد."</p>
+                    <p style="text-align: left; margin-top: 1rem; font-style: italic;">- دکتر مریم رضایی</p>
+                </div>
+                
+                <div class="review">
+                    <h2>مجله ادبیات جهان</h2>
+                    <p>"این رمان ترکیبی استادانه از کمدی، ماجراجویی و نگاه طنزآمیز به تاریخ است. یوناسن با روایتی دوخطی، همزمان گذشته و حال را به تصویر می‌کشد و ارتباط هوشمندانه‌ای بین آنها برقرار می‌کند. طنز ظریف و موقعیت‌های غیرمنتظره، خواننده را از اولین صفحه مجذوب خود می‌کند. 'پیرمرد صدساله' بدون شک یکی از برجسته‌ترین آثار کمدی دهه اخیر است."</p>
+                    <p style="text-align: left; margin-top: 1rem; font-style: italic;">- علی محمدی</p>
+                </div>
+                
+                <div class="review">
+                    <h2>پایگاه نقد کتاب</h2>
+                    <p>"شخصیت‌پردازی قوی و طنز هوشمندانه از نقاط قوت این اثر هستند. یوناسن با مهارت بسیاری، شخصیت آلن را خلق کرده است - فردی ساده که در عین سادگی، عمق و خرد بسیاری دارد. روایت تاریخ از نگاه یک فرد عادی، ایده‌ای نو و جذاب است که به خوبی اجرا شده است. تنها نقطه ضعف اثر، گاهی اوقات پیش‌پاافتاده بودن برخی از موقعیت‌های کمدی است که ممکن است برای برخی خوانندگان قابل قبول نباشد."</p>
+                    <p style="text-align: left; margin-top: 1rem; font-style: italic;">- سارا حسینی</p>
+                </div>
+
+                <div class="review">
+                    <h2>هفته‌نامه سینمایی</h2>
+                    <p>"اقتباس سینمایی از این رمان نیز به همان اندازه کتاب موفق بود. رابرت گوستافسون در نقش آلن کارلسون درخشید و توانست ظرافت‌های طنزآمیز شخصیت را به خوبی منتقل کند. فیلمنامه با وفاداری به روح اثر اصلی، داستان را به شکلی تصویری و جذاب روایت کرد. این اثر ثابت کرد که داستان‌های عمیق می‌توانند همزمان سرگرم‌کننده و معنادار باشند."</p>
+                    <p style="text-align: left; margin-top: 1rem; font-style: italic;">- پویا امینی</p>
+                </div>
+                
+                <div class="page-number">صفحه ۷</div>
+            </div>
+        </div>
+        
+        <footer>
+            <button class="nav-btn" onclick="showPage('characters-page')"><i class="fas fa-arrow-right"></i> صفحه قبل</button>
+            <button class="nav-btn" onclick="showPage('novel-page')"><i class="fas fa-arrow-left"></i> صفحه بعد</button>
+        </footer>
+    </div>
+
+    <!-- Novel Page -->
+    <div id="novel-page" class="content-page">
+        <div class="page-header">
+            <h1>پیرمرد صدساله‌ای که از پنجره بیرون پرید و ناپدید شد</h1>
+            <p>متن کامل رمان</p>
+        </div>
+        
+        <div class="book-page">
+            <h2>فصل اول: فرار از آسایشگاه</h2>
+            <p>روز ۲ مه سال ۲۰۰۵، آلن کارلسون دقیقاً صد ساله شد. در آسایشگاه سالمندان مالکو، جشن بزرگی برایش ترتیب داده بودند. شهردار، رئیس شورای شهر و حتی یک گزارشگر محلی روزنامه برای تهیه گزارش حضور داشتند.</p>
+            
+            <p>اما آلن علاقه‌ای به جشن نداشت. او از پنجره اتاقش به بیرون نگاه کرد و به این فکر کرد که چگونه از این مکان فرار کند. پرستاران مدام مراقبش بودند، چون می‌دانستند که آلن قبلاً هم چندبار سعی کرده بود فرار کند.</p>
+            
+            <p>آلن فردی بود قدبلند و لاغر با موهای سفید و چشمانی آبی که هنوز هم نگاهی کنجکاو و هوشمند داشت. او در طول صد سال زندگی‌اش، اتفاقات زیادی را دیده و تجربه کرده بود. از جنگ جهانی اول و دوم گرفته تا سفر به کشورهای مختلف و ملاقات با شخصیت‌های مهم تاریخی.</p>
+            
+            <p>سرانجام، وقتی همه مشغول آماده کردن کیک و شامپاین بودند، آلن از فرصت استفاده کرد. به آرامی از پنجره اتاقش بیرون پرید و به سمت ایستگاه اتوبوس نزدیک آسایشگاه رفت. او فقط یک چمدان کوچک به همراه داشت که حاوی مقداری پول، یک جفت لباس اضافه و خاطراتش بود.</p>
+            
+            <div class="footnote">مالکو: شهری در جنوب سوئد که داستان از آنجا شروع می‌شود.</div>
+            <div class="page-number">صفحه ۸</div>
+        </div>
+        
+        <div class="book-page">
+            <h2>فصل اول: فرار از آسایشگاه (ادامه)</h2>
+            <p>در ایستگاه اتوبوس، آلن با مردی جوان به نام یولیوس آشنا شد. یولیوس که قصد داشت چمدان آلن را بدزدد، ناخواسته وارد ماجرای فرار او شد. وقتی اتوبوس به ایستگاه رسید، آلن به داخل رفت و یولیوس هم به دنبالش رفت.</p>
+            
+            <p>در اتوبوس، آلن شروع به تعریف خاطراتش کرد. او از روزی گفت که در اسپانیا با فرانکو ملاقات کرده بود، یا زمانی که در آمریکا با ترومن، رئیس‌جمهور وقت، شام خورده بود. یولیوس در ابتدا فکر می‌کرد آلن دچار توهم شده است، اما به مرور متوجه شد که این پیرمرد واقعاً چیزهای زیادی دیده و تجربه کرده است.</p>
+            
+            <p>اتوبوس به شهر بعدی رسید و آلن و یولیوس در یک هتل ارزان‌قیمت اقامت کردند. همان شب، پلیس به هتل حمله کرد، اما آلن و یولیوس توانستند از پنجره اتاق فرار کنند و دوباره ناپدید شوند.</p>
+            
+            <div class="page-number">صفحه ۹</div>
+        </div>
+        
+        <div class="book-page">
+            <h2>فصل دوم: سفر به گذشته</h2>
+            <p>همزمان با فرار آلن از آسایشگاه، داستان به گذشته برمی‌گردد و زندگی پرماجرای او را روایت می‌کند. آلن در سال ۱۹۰۵ در یک خانواده معمولی سوئدی به دنیا آمد. پدرش سوسیالیست بود و مادرش زنی خانهدار.</p>
+            
+            <p>در جوانی، آلن به عنوان کارگر در یک کارخانه مواد منفجره مشغول به کار شد. اینجا بود که استعدادش در زمینه مواد شیمیایی و انفجاری کشف شد. او به زودی به یکی از متخصصان برجسته در این زمینه تبدیل شد.</p>
+            
+            <p>در طول جنگ جهانی دوم، آلن به صورت اتفاقی وارد پروژه منهتن در آمریکا شد - پروژه‌ای که منجر به ساخت اولین بمب اتم شد. آلن اگرچه سوئدی بود، اما به دلیل تخصصش در مواد منفجره، به این پروژه دعوت شد.</p>
+            
+            <p>آلن در طول زندگی‌اش با بسیاری از شخصیت‌های تاریخی مهم ملاقات کرده بود: فرانکو در اسپانیا، ترومن در آمریکا، استالین در شوروی، و مائو در چین. در هر یک از این ملاقات‌ها، آلن به شکلی غیرمنتظره حضور داشت و گاهی حتی بر تصمیمات مهم تاریخی تأثیر می‌گذاشت.</p>
+            
+            <div class="footnote">پروژه منهتن: پروژه محرمانه آمریکا برای ساخت بمب اتم در طول جنگ جهانی دوم.</div>
+            <div class="page-number">صفحه ۱۰</div>
+        </div>
+        
+ <!-- ادامه فصل دوم: سفر به گذشته -->
+<div class="book-page">
+    <h2>فصل دوم: سفر به گذشته (ادامه)</h2>
+    <p>در طول جنگ جهانی دوم، آلن به عنوان یک سوئدی بی‌طرف، فرصت‌های زیادی برای سفر و ملاقات با رهبران جهانی داشت. او در اسپانیا با ژنرال فرانکو ملاقات کرد و در کمال تعجب، به او در حل یک مشکل فنی مربوط به مواد منفجره کمک کرد.</p>
+    
+    <p>فرانکو که تحت تأثیر هوش و دانش آلن قرار گرفته بود، از او دعوت کرد تا در اسپانیا بماند و به عنوان مشاور فنی کار کند. اما آلن که به آزادی و سفر علاقه داشت، این پیشنهاد را رد کرد و به سفر خود ادامه داد.</p>
+    
+    <p>در سال ۱۹۴۵، آلن به صورت کاملاً اتفاقی وارد پروژه منهتن شد. او که برای دیدار از یک آزمایشگاه علمی به آمریکا رفته بود، با یکی از دانشمندان پروژه آشنا شد و به دلیل تخصصش در مواد شیمیایی، به این پروژه محرمانه دعوت شد.</p>
+    
+    <div class="footnote">پروژه منهتن: پروژه محرمانه آمریکا برای ساخت اولین بمب اتمی</div>
+    <div class="page-number">صفحه ۱۱</div>
+</div>
+
+<div class="book-page">
+    <h2>فصل دوم: سفر به گذشته (ادامه)</h2>
+    <p>آلن در پروژه منهتن با بسیاری از دانشمندان برجسته از جمله انریکو فرمی و رابرت اوپنهایمر همکاری کرد. اگرچه او رسماً عضوی از تیم نبود، اما ایده‌هایش در زمینه مواد منفجره برای پیشرفت پروژه بسیار ارزشمند بود.</p>
+    
+    <p>در یکی از شب‌ها، آلن به طور تصادفی شنید که دانشمندان در مورد اخلاقیات استفاده از بمب اتم بحث می‌کنند. این بحث عمیقاً روی او تأثیر گذاشت و باعث شد به عواقب کار خود فکر کند.</p>
+    
+    <p>پس از پایان جنگ، آلن به سوئد بازگشت و سعی کرد زندگی عادی‌ای داشته باشد. اما مهارت‌های منحصر به فردش باعث شد دوباره به دنیای سیاست و تاریخ کشیده شود.</p>
+    
+    <div class="page-number">صفحه ۱۲</div>
+</div>
+
+<!-- فصل سوم: ملاقات با افراد عجیب -->
+<div class="book-page">
+    <h2>فصل سوم: ملاقات با افراد عجیب</h2>
+    <p>در خط داستانی حال، آلن و یولیوس پس از فرار از هتل، به یک سیرک سیار برخوردند. صاحب سیرک، مردی به نام بنی بود که با دیدن وضعیت بد آلن و یولیوس، به آنها پناه داد.</p>
+    
+    <p>بنی فردی مهربان اما مرموز بود. او در گذشته یک دلال هنری بود اما پس از یک شکست عشقی، زندگی خود را تغییر داده و سیرک راه انداخته بود. بنی به آلن و یولیوس پیشنهاد داد که تا زمانی که شرایط آرام شود، در سیرک بمانند.</p>
+    
+    <p>آلن که در سیرک احساس امنیت می‌کرد، شروع به کمک به هنرمندان سیرک کرد. او با استفاده از دانش شیمی‌اش، افکت‌های نوری و صوتی جذابی برای نمایش‌ها ایجاد کرد که باعث محبوبیت بیشتر سیرک شد.</p>
+    
+    <div class="page-number">صفحه ۱۳</div>
+</div>
+
+<div class="book-page">
+    <h2>فصل سوم: ملاقات با افراد عجیب (ادامه)</h2>
+    <p>در همین حین، گونبلاد، مأمور پلیس، همچنان به دنبال آلن بود. او که در ابتدا فقط می‌خواست آلن را به آسایشگاه بازگرداند، به مرور متوجه شد که این پرونده پیچیده‌تر از آن چیزی است که فکر می‌کرد.</p>
+    
+    <p>گونبلاد در تحقیقاتش متوجه شد که آلن در گذشته فرد مهمی بوده و با بسیاری از شخصیت‌های تاریخی ارتباط داشته است. این کشف کنجکاوی او را بیشتر کرد و مصمم شد که حقیقت را پیدا کند.</p>
+    
+    <p>در سیرک، آلن با زنی به نام سونیا آشنا شد. سونیا بندبازی حرفه‌ای بود که در جوانی در المپیک شرکت کرده بود. او و آلن به سرعت با هم دوست شدند و سونیا شروع به مراقبت از آلن کرد.</p>
+    
+    <div class="page-number">صفحه ۱۴</div>
+</div>
+
+<div class="book-page">
+    <h2>فصل سوم: ملاقات با افراد عجیب (ادامه)</h2>
+    <p>یولیوس نیز در سیرک تغییر کرد. او که قبلاً فقط به فکر دزدی و پول درآوردن بود، تحت تأثیر آلن و بنی قرار گرفت و شروع به کمک در کارهای سیرک کرد. یولیوس استعدادش در شعبده‌بازی را کشف کرد و به یکی از محبوب‌ترین هنرمندان سیرک تبدیل شد.</p>
+    
+    <p>یک شب، وقتی سیرک در حال اجرای نمایش بود، گونبلاد و تیمش به محل رسیدند. اما بنی با هوشیاری متوجه حضور پلیس شد و به آلن و یولیوس کمک کرد تا از پشت صحنه فرار کنند.</p>
+    
+    <p>آلن، یولیوس و سونیا با یک وانت سیرک فرار کردند و به سمت شمال سوئد حرکت کردند. آنها نمی‌دانستند که این سفر چه ماجراجویی‌های دیگری برایشان به ارمغان خواهد آورد.</p>
+    
+    <div class="page-number">صفحه ۱۵</div>
+</div>
+
+<!-- فصل چهارم: تعقیب و گریز -->
+<div class="book-page">
+    <h2>فصل چهارم: تعقیب و گریز</h2>
+    <p>در راه شمال، آلن شروع به تعریف خاطرات بیشتری از گذشته کرد. او از ملاقاتش با ژوزف استالین در مسکو گفت - ملاقاتی که به طور کاملاً تصادفی رخ داده بود.</p>
+    
+    <p>در سال ۱۹۴۷، آلن برای تجارت به مسکو رفته بود. در یک مهمانی، او با استالین آشنا شد و به دلیل دانشش در زمینه صنعت، مورد توجه رهبر شوروی قرار گرفت. استالین از آلن خواست که در توسعه صنعتی شوروی کمک کند، اما آلن که از فضای سیاسی شوروی خوشش نمی‌آمد، این پیشنهاد را رد کرد.</p>
+    
+    <p>سونیا که به داستان‌های آلن گوش می‌داد، شگفت‌زده بود که چگونه این پیرمرد ظاهراً معمولی، چنین زندگی پرماجرایی داشته است.</p>
+    
+    <div class="page-number">صفحه ۱۶</div>
+</div>
+
+<div class="book-page">
+    <h2>فصل چهارم: تعقیب و گریز (ادامه)</h2>
+    <p>در همین حین، گونبلاد که حالا مصمم تر شده بود، به دنبال آنها به شمال سوئد آمده بود. او با تحقیقات بیشتر متوجه شده بود که آلن نه تنها یک فراری از آسایشگاه است، بلکه ممکن است کلیدی برای حل یک پرونده تاریخی باشد.</p>
+    
+    <p>گونبلاد در آرشیوهای قدیمی، نام آلن را در پرونده‌های مربوط به جنگ سرد پیدا کرده بود. به نظر می‌رسید آلن در مذاکات پشت پرده بین قدرت‌های جهانی نقش داشته است.</p>
+    
+    <p>آلن، سونیا و یولیوس به یک دهکده کوچک در شمال سوئد رسیدند. این دهکده نزدیک مرز نروژ بود و ساکنانش مردمانی ساده و مهمان‌نواز بودند.</p>
+    
+    <div class="page-number">صفحه ۱۷</div>
+</div>
+
+<div class="book-page">
+    <h2>فصل چهارم: تعقیب و گریز (ادامه)</h2>
+    <p>در دهکده، آنها با یک پیرمرد به نام اکسل آشنا شدند. اکسل که خودش گذشته‌ای مرموز داشت، به آنها پناه داد. او در جوانی یک جاسوس بین‌المللی بود و حالا در انزوا زندگی می‌کرد.</p>
+    
+    <p>اکسل و آلن به سرعت با هم ارتباط برقرار کردند. هر دو زندگی‌های پرماجرایی داشتند و هر دو از دنیای سیاست و قدرت فرار کرده بودند.</p>
+    
+    <p>یک شب، وقتی همه دور آتش نشسته بودند، اکسل داستان زندگی خود را تعریف کرد. او در جنگ سرد برای سازمان‌های اطلاعاتی مختلف کار کرده بود و اسرار زیادی را می‌دانست.</p>
+    
+    <div class="page-number">صفحه ۱۸</div>
+</div>
+
+<div class="book-page">
+    <h2>فصل چهارم: تعقیب و گریز (ادامه)</h2>
+    <p>گونبلاد سرانجام به دهکده رسید. اما وقتی با اکسل روبرو شد، متوجه شد که این پرونده بسیار پیچیده‌تر از آن چیزی است که تصور می‌کرد.</p>
+    
+    <p>اکسل و گونبلاد با هم صحبت کردند و اکسل توضیح داد که آلن فردی بی‌آزار است و فقط می‌خواهد بقیه عمرش را در آرامش زندگی کند. او از گونبلاد خواست که به آلن اجازه دهد آزاد باشد.</p>
+    
+    <p>گونبلاد که تحت تأثیر صحبت‌های اکسل قرار گرفته بود، قبول کرد که به آلن فرصت دهد. اما او از آلن خواست که داستان کامل زندگی خود را برایش تعریف کند.</p>
+    
+    <div class="page-number">صفحه ۱۹</div>
+</div>
+
+<!-- فصل پنجم: پایان ماجراجویی -->
+<div class="book-page">
+    <h2>فصل پنجم: پایان ماجراجویی</h2>
+    <p>آلن موافقت کرد که داستان زندگی خود را برای گونبلاد تعریف کند. او از ابتدای زندگی‌اش گفت - از دوران کودکی در سوئد تا سفرهایش به سراسر جهان.</p>
+    
+    <p>او تعریف کرد که چگونه در طول زندگی‌اش، شاهد تحولات بزرگ تاریخی بود: از ظهور و سقوط رژیم‌های مختلف تا پیشرفت‌های علمی و تکنولوژیکی.</p>
+    
+    <p>آلن توضیح داد که فلسفه زندگی ساده‌ای دارد: "زندگی مانند یک ماده منفجره است - باید مراقب بود که چگونه با آن برخورد کرد، اما در عین حال باید از زیبایی‌های آن لذت برد."</p>
+    
+    <div class="page-number">صفحه ۲۰</div>
+</div>
+
+<div class="book-page">
+    <h2>فصل پنجم: پایان ماجراجویی (ادامه)</h2>
+    <p>گونبلاد که تحت تأثیر داستان آلن قرار گرفته بود، تصمیم گرفت به او کمک کند. او با مسئولان آسایشگاه تماس گرفت و ترتیب‌هایی داد که آلن بتواند آزادانه زندگی کند، بدون اینکه مجبور باشد به آسایشگاه بازگردد.</p>
+    
+    <p>سونیا و یولیوس نیز تصمیم گرفتند با آلن بمانند. آنها یک خانه کوچک در نزدیکی دهکده اجاره کردند و با هم زندگی جدیدی را آغاز کردند.</p>
+    
+    <p>آلن در این خانه جدید، بالاخره آرامشی را پیدا کرد که مدت‌ها در جستجویش بود. او می‌توانست هر وقت بخواهد به دهکده برود و با اکسل و دیگران معاشرت کند.</p>
+    
+    <div class="page-number">صفحه ۲۱</div>
+</div>
+
+<div class="book-page">
+    <h2>فصل پنجم: پایان ماجراجویی (ادامه)</h2>
+    <p>یک سال بعد، در روز تولد ۱۰۱ سالگی آلن، همه در خانه جدیدش جمع شدند: سونیا، یولیوس، بنی از سیرک، اکسل، و حتی گونبلاد.</p>
+    
+    <p>آنها با هم جشن گرفتند و به خاطرات ماجراجویی‌هایشان خندیدند. آلن احساس می‌کرد که بالاخره خانواده‌ای پیدا کرده است - خانواده‌ای که نه با خون، بلکه با تجربیات مشترک و دوستی به هم پیوند خورده بودند.</p>
+    
+    <p>در پایان شب، وقتی همه رفته بودند، آلن به پنجره رفت و به ماه نگاه کرد. او به این فکر کرد که چگونه یک تصمیم ساده - پریدن از پنجره آسایشگاه - زندگی او را برای همیشه تغییر داده بود.</p>
+    
+    <div class="page-number">صفحه ۲۲</div>
+</div>
+
+<div class="book-page">
+    <h2>فصل پنجم: پایان ماجراجویی (پایان)</h2>
+    <p>آلن فهمیده بود که سن فقط یک عدد است و مهم این است که چگونه زندگی کنیم. او در ۱۰۱ سالگی، زندگی جدیدی را آغاز کرده بود - زندگی‌ای پر از دوستی، ماجراجویی و معنای تازه.</p>
+    
+    <p>او به این فکر کرد که شاید روزی دوباره به سفر برود، یا شاید کتاب خاطراتش را بنویسد. اما برای الان، فقط از آرامش و شادی لحظه حال لذت می‌برد.</p>
+    
+    <p>آلن پنجره را بست و به رختخواب رفت. فردا روز جدیدی بود، پر از احتمالات و فرصت‌های تازه. و او، با تمام ۱۰۱ سال عمرش، برای هر چیزی آماده بود.</p>
+    
+    <div class="page-number">صفحه ۲۳</div>
+</div>
+        
+        <footer>
+            <button class="nav-btn" onclick="showPage('reviews-page')"><i class="fas fa-arrow-right"></i> صفحه قبل</button>
+            <button class="nav-btn" onclick="showPage('end-page')"><i class="fas fa-flag-checkered"></i> پایان مطالعه</button>
+        </footer>
+    </div>
+
+    <!-- Settings Page -->
+    <div id="settings-page" class="content-page">
+        <div class="page-header">
+            <h1>تنظیمات</h1>
+            <p>شخصی‌سازی تجربه خواندن</p>
+        </div>
+        
+        <div class="page-content">
+            <div class="book-page">
+                <div class="setting-option">
+                    <label for="theme-select" class="setting-label">تم:</label>
+                    <select id="theme-select" onchange="changeTheme(this.value)">
+                        <option value="light">روشن</option>
+                        <option value="dark">تیره</option>
+                        <option value="ancient">باستانی</option>
+                        <option value="vintage">کلاسیک</option>
+                        <option value="modern">مدرن</option>
+                    </select>
+                </div>
+                
+                <div class="setting-option">
+                    <label for="font-select" class="setting-label">فونت:</label>
+                    <select id="font-select" onchange="changeFont(this.value)">
+                        <option value="vazir">وزیر</option>
+                        <option value="tahoma">تهما</option>
+                        <option value="arial">آریال</option>
+                        <option value="lotus">لوتوس</option>
+                        <option value="mitra">میترا</option>
+                        <option value="nazanin">نازنین</option>
+                        <option value="yekan">یکان</option>
+                        <option value="sahel">ساحل</option>
+                        <option value="shabnam">شبنم</option>
+                        <option value="samim">سمیم</option>
+                        <option value="tanha">تنها</option>
+                    </select>
+                </div>
+                
+                <div class="setting-option">
+                    <label for="font-size" class="setting-label">سایز فونت:</label>
+                    <input type="range" id="font-size" min="12" max="24" value="16" onchange="changeFontSize(this.value)">
+                    <span id="font-size-value">16px</span>
+                </div>
+                
+                <div class="setting-option">
+                    <label for="bg-music" class="setting-label">موسیقی زمینه:</label>
+                    <input type="checkbox" id="bg-music" onchange="toggleBackgroundMusic(this.checked)">
+                </div>
+                
+                <div class="setting-option">
+                    <label for="sound-effects" class="setting-label">افکت‌های صوتی:</label>
+                    <input type="checkbox" id="sound-effects" onchange="toggleSoundEffects(this.checked)">
+                </div>
+                
+                <div class="setting-option">
+                    <label for="page-turn" class="setting-label">صدای ورق زدن:</label>
+                    <input type="checkbox" id="page-turn" onchange="togglePageTurnSound(this.checked)">
+                </div>
+                
+                <div class="setting-option">
+                    <label for="auto-scroll" class="setting-label">پیمایش خودکار:</label>
+                    <input type="checkbox" id="auto-scroll" onchange="toggleAutoScroll(this.checked)">
+                </div>
+                
+                <div style="margin-top: 2rem; padding-top: 1rem; border-top: 1px solid rgba(0,0,0,0.1);">
+                    <button class="nav-btn" onclick="resetSettings()" style="width: 100%;"><i class="fas fa-undo"></i> بازنشانی تنظیمات</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Creators Page -->
+    <div id="creators-page" class="content-page">
+        <div class="page-header">
+            <h1>سازندگان</h1>
+            <p>تیتراژ پایانی اثر</p>
+        </div>
+        
+        <div class="page-content">
+            <div class="book-page">
+                <div class="credit-item">
+                    <h3>گردآورنده پروژه:</h3>
+                    <p>حسام‌الدین</p>
+                    <p>اینستاگرام: <a href="https://www.instagram.com/hessamedien" target="_blank">@hessamedien</a></p>
+                </div>
+                
+                <div class="credit-item">
+                    <h3>نویسنده اصلی:</h3>
+                    <p>یوناس یوناسن</p>
+                </div>
+                
+                <div class="credit-item">
+                    <h3>مترجم و گردآورنده:</h3>
+                    <p>حسام‌الدین</p>
+                </div>
+                
+                <div class="credit-item">
+                    <h3>طراحی و توسعه:</h3>
+                    <p>حسام‌الدین</p>
+                </div>
+                                
+                <div class="credit-item">
+                    <h3>صداپیشگان:</h3>
+                    <p>رابرت گوستافسون، ایوار ویکمان، دیوید وایبرگ، میا اسکیرینگ، یان میکل</p>
+                </div>
+                
+                <div class="credit-item">
+                    <h3>کپی‌رایت:</h3>
+                    <p>© کلیه حقوق محفوظ است - ۱۴۰۳</p>
+                    <p>این اثر بر اساس رمان "The 100-Year-Old Man Who Climbed Out the Window and Disappeared" نوشته یوناس یوناسن اقتباس شده است.</p>
+                </div>
+                
+                <div class="page-number">تیتراژ پایانی</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- End Page -->
+    <div id="end-page" class="content-page">
+        <div class="page-header">
+            <h1>با تشکر از مطالعه شما</h1>
+            <p>پایان رمان پیرمرد صدساله‌ای که از پنجره بیرون پرید و ناپدید شد</p>
+        </div>
+        
+        <div class="page-content">
+            <div class="book-page" style="text-align: center;">
+                <h2>تقدیر و تشکر</h2>
+                <p>از اینکه وقت ارزشمند خود را به مطالعه "پیرمرد صدساله‌ای که از پنجره بیرون پرید و ناپدید شد" اختصاص دادید، صمیمانه سپاسگزاریم.</p>
+                
+                <p>امیدواریم از این داستان کمدی و ماجراجویانه لذت برده باشید و همانند آلن کارلسون، کنجکاوی و شجاعت را در زندگی خود تجربه کنید.</p>
+                
+                <p>این رمان حاصل ماه‌ها تلاش و عشق به داستان‌سرایی است. اگر این اثر را دوست داشتید، لطفاً آن را با دوستان خود به اشتراک بگذارید.</p>
+                
+                <div style="margin: 3rem 0;">
+                    <p>با احترام،</p>
+                    <p style="font-size: 1.5rem; color: var(--accent-color); margin-top: 1rem;">حسام‌الدین</p>
+                </div>
+                
+                <div class="actions" style="display: flex; flex-direction: column; gap: 1rem; margin-top: 2rem;">
+                    <button class="nav-btn" onclick="printNovel()" style="width: 100%;"><i class="fas fa-print"></i> چاپ رمان کامل</button>
+                    <button class="nav-btn" onclick="shareNovel()" style="width: 100%;"><i class="fas fa-share-alt"></i> اشتراک‌گذاری</button>
+                    <button class="nav-btn" onclick="showPage('novel-page')" style="width: 100%;"><i class="fas fa-redo"></i> بازخوانی رمان</button>
+                    <button class="nav-btn" onclick="showMainMenu()" style="width: 100%;"><i class="fas fa-home"></i> بازگشت به منوی اصلی</button>
+                </div>
+                
+                <div class="page-number">پایان</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Button -->
+    <button class="floating-btn" onclick="toggleSettingsPanel()">
+        <i class="fas fa-palette"></i>
+    </button>
+
+    <!-- Settings Panel -->
+    <div class="settings-panel" id="settings-panel">
+        <div class="settings-header">
+            <div class="settings-title">تنظیمات سریع</div>
+            <button class="close-settings" onclick="toggleSettingsPanel()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="setting-option">
+            <label for="quick-theme" class="setting-label">تم:</label>
+            <select id="quick-theme" onchange="changeTheme(this.value)">
+                <option value="light">روشن</option>
+                <option value="dark">تیره</option>
+                <option value="ancient">باستانی</option>
+                <option value="vintage">کلاسیک</option>
+                <option value="modern">مدرن</option>
+            </select>
+        </div>
+        
+        <div class="setting-option">
+            <label for="quick-font" class="setting-label">فونت:</label>
+            <select id="quick-font" onchange="changeFont(this.value)">
+                <option value="vazir">وزیر</option>
+                <option value="tahoma">تهما</option>
+                <option value="mitra">میترا</option>
+                <option value="shabnam">شبنم</option>
+            </select>
+        </div>
+        
+        <div class="setting-option">
+            <label for="quick-font-size" class="setting-label">سایز فونت:</label>
+            <input type="range" id="quick-font-size" min="12" max="24" value="16" onchange="changeFontSize(this.value)">
+        </div>
+    </div>
+
+    <!-- Music Player -->
+    <div class="music-player" id="music-player">
+        <button class="music-control" id="music-toggle">
+            <i class="fas fa-play" id="music-icon"></i>
+        </button>
+        <div class="music-title" id="music-title">موسیقی زمینه</div>
+        <button class="music-control" id="music-volume">
+            <i class="fas fa-volume-up"></i>
+        </button>
+    </div>
+
+    <!-- Audio Elements -->
+    <audio id="background-music" loop>
+        <!-- Using a placeholder audio source that should work -->
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+    
+    <audio id="page-turn-sound">
+        <!-- Using a placeholder audio source for page turn -->
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-page-turn-swipe-1492.mp3" type="audio/mpeg">
+    </audio>
+    
+    <audio id="click-sound">
+        <!-- Using a placeholder audio source for click -->
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-select-click-1109.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        // Initialize the application
+        document.addEventListener('DOMContentLoaded', function() {
+            // Show intro page for 3 seconds then transition to main menu
+            setTimeout(function() {
+                document.getElementById('intro-page').style.display = 'none';
+                showMainMenu();
+            }, 3000);
+            
+            // Initialize settings
+            initializeSettings();
+            
+            // Initialize progress bar
+            initializeProgressBar();
+            
+            // Initialize music player
+            initializeMusicPlayer();
+        });
+
+        // Page navigation functions
+        function showPage(pageId) {
+            // Play page turn sound if enabled
+            playSound('page-turn-sound');
+            
+            // Hide all content pages
+            const pages = document.querySelectorAll('.content-page');
+            pages.forEach(page => {
+                page.style.display = 'none';
+            });
+            
+            // Hide main menu
+            document.getElementById('main-menu').style.display = 'none';
+            
+            // Show the requested page
+            document.getElementById(pageId).style.display = 'block';
+            
+            // Update progress bar
+            updateProgressBar();
+            
+            // Update nav title
+            updateNavTitle(pageId);
+        }
+
+        function showMainMenu() {
+            // Play click sound if enabled
+            playSound('click-sound');
+            
+            // Hide all content pages
+            const pages = document.querySelectorAll('.content-page');
+            pages.forEach(page => {
+                page.style.display = 'none';
+            });
+            
+            // Show main menu
+            document.getElementById('main-menu').style.display = 'flex';
+            
+            // Update nav title
+            document.getElementById('nav-title').textContent = 'پیرمرد صدساله';
+        }
+
+        function startReading() {
+            showPage('title-page');
+        }
+
+        function exitApp() {
+            if (confirm('آیا مطمئن هستید که می‌خواهید از برنامه خارج شوید؟')) {
+                // In a real app, this would close the window or app
+                alert('با تشکر از استفاده شما از اپلیکیشن پیرمرد صدساله');
+            }
+        }
+
+        // Update navigation title based on current page
+        function updateNavTitle(pageId) {
+            const titles = {
+                'title-page': 'صفحه عنوان',
+                'copyright-page': 'اطلاعات نشر',
+                'toc-page': 'فهرست مطالب',
+                'foreword-page': 'پیشگفتار',
+                'preface-page': 'مقدمه',
+                'characters-page': 'شخصیت‌ها',
+                'reviews-page': 'نقد و بررسی',
+                'novel-page': 'پیرمرد صدساله',
+                'settings-page': 'تنظیمات',
+                'creators-page': 'سازندگان',
+                'end-page': 'پایان'
+            };
+            
+            document.getElementById('nav-title').textContent = titles[pageId] || 'پیرمرد صدساله';
+        }
+
+        // Progress bar functions
+        function initializeProgressBar() {
+            window.addEventListener('scroll', updateProgressBar);
+        }
+
+        function updateProgressBar() {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById("progress-bar").style.width = scrolled + "%";
+        }
+
+        // Settings functions
+        function initializeSettings() {
+            // Load saved settings from localStorage if available
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            const savedFont = localStorage.getItem('font') || 'vazir';
+            const savedFontSize = localStorage.getItem('fontSize') || '16';
+            const savedBgMusic = localStorage.getItem('bgMusic') === 'true';
+            const savedSoundEffects = localStorage.getItem('soundEffects') === 'true';
+            const savedPageTurn = localStorage.getItem('pageTurn') === 'true';
+            const savedAutoScroll = localStorage.getItem('autoScroll') === 'true';
+            
+            // Apply saved settings
+            changeTheme(savedTheme);
+            changeFont(savedFont);
+            changeFontSize(savedFontSize);
+            toggleBackgroundMusic(savedBgMusic);
+            toggleSoundEffects(savedSoundEffects);
+            togglePageTurnSound(savedPageTurn);
+            toggleAutoScroll(savedAutoScroll);
+            
+            // Update UI elements to reflect saved settings
+            document.getElementById('theme-select').value = savedTheme;
+            document.getElementById('font-select').value = savedFont;
+            document.getElementById('font-size').value = savedFontSize;
+            document.getElementById('font-size-value').textContent = savedFontSize + 'px';
+            document.getElementById('bg-music').checked = savedBgMusic;
+            document.getElementById('sound-effects').checked = savedSoundEffects;
+            document.getElementById('page-turn').checked = savedPageTurn;
+            document.getElementById('auto-scroll').checked = savedAutoScroll;
+            document.getElementById('quick-theme').value = savedTheme;
+            document.getElementById('quick-font').value = savedFont;
+            document.getElementById('quick-font-size').value = savedFontSize;
+        }
+
+        function changeTheme(theme) {
+            const body = document.body;
+            
+            // Remove all theme classes
+            body.classList.remove('dark-theme', 'ancient-theme', 'vintage-theme', 'modern-theme');
+            
+            // Add the selected theme class
+            if (theme !== 'light') {
+                body.classList.add(theme + '-theme');
+            }
+            
+            // Save theme preference
+            localStorage.setItem('theme', theme);
+        }
+
+        function changeFont(font) {
+            const body = document.body;
+            
+            // Remove all font classes
+            const fontClasses = ['vazir', 'tahoma', 'arial', 'lotus', 'mitra', 'nazanin', 'yekan', 'sahel', 'shabnam', 'samim', 'tanha'];
+            fontClasses.forEach(fontClass => {
+                body.classList.remove('font-' + fontClass);
+            });
+            
+            // Add the selected font class
+            body.classList.add('font-' + font);
+            
+            // Save font preference
+            localStorage.setItem('font', font);
+        }
+
+        function changeFontSize(size) {
+            document.documentElement.style.setProperty('--font-size', size + 'px');
+            
+            // Update font size value display
+            document.getElementById('font-size-value').textContent = size + 'px';
+            
+            // Save font size preference
+            localStorage.setItem('fontSize', size);
+        }
+
+        function toggleBackgroundMusic(enable) {
+            const music = document.getElementById('background-music');
+            const musicIcon = document.getElementById('music-icon');
+            const musicToggle = document.getElementById('music-toggle');
+            
+            if (enable) {
+                // Try to play music, but handle autoplay restrictions
+                music.play().catch(e => {
+                    console.log('Auto-play was prevented. User interaction required.');
+                    // Show a message to user that they need to interact to play music
+                    musicToggle.title = "برای پخش موسیقی، ابتدا با صفحه تعامل کنید";
+                });
+                musicIcon.classList.remove('fa-play');
+                musicIcon.classList.add('fa-pause');
+                musicToggle.setAttribute('data-playing', 'true');
+            } else {
+                music.pause();
+                musicIcon.classList.remove('fa-pause');
+                musicIcon.classList.add('fa-play');
+                musicToggle.setAttribute('data-playing', 'false');
+            }
+            
+            // Save background music preference
+            localStorage.setItem('bgMusic', enable);
+        }
+
+        function toggleSoundEffects(enable) {
+            // Save sound effects preference
+            localStorage.setItem('soundEffects', enable);
+        }
+
+        function togglePageTurnSound(enable) {
+            // Save page turn sound preference
+            localStorage.setItem('pageTurn', enable);
+        }
+
+        function toggleAutoScroll(enable) {
+            // Save auto scroll preference
+            localStorage.setItem('autoScroll', enable);
+            
+            if (enable) {
+                // Start auto scroll
+                startAutoScroll();
+            } else {
+                // Stop auto scroll
+                stopAutoScroll();
+            }
+        }
+
+        let autoScrollInterval;
+        function startAutoScroll() {
+            autoScrollInterval = setInterval(() => {
+                window.scrollBy(0, 1);
+            }, 50);
+        }
+
+        function stopAutoScroll() {
+            if (autoScrollInterval) {
+                clearInterval(autoScrollInterval);
+            }
+        }
+
+        function playSound(soundId) {
+            if (localStorage.getItem('soundEffects') === 'true') {
+                const sound = document.getElementById(soundId);
+                sound.currentTime = 0;
+                sound.play().catch(e => console.log('Sound play failed:', e));
+            }
+        }
+
+        function toggleSettingsPanel() {
+            const panel = document.getElementById('settings-panel');
+            if (panel.style.display === 'flex') {
+                panel.style.display = 'none';
+            } else {
+                panel.style.display = 'flex';
+            }
+            
+            // Play click sound if enabled
+            playSound('click-sound');
+        }
+
+        function resetSettings() {
+            if (confirm('آیا مطمئن هستید که می‌خواهید همه تنظیمات به حالت پیش‌فرض بازنشانی شوند؟')) {
+                localStorage.clear();
+                initializeSettings();
+                location.reload();
+            }
+        }
+
+        // Music player functions
+        function initializeMusicPlayer() {
+            const musicToggle = document.getElementById('music-toggle');
+            const musicVolume = document.getElementById('music-volume');
+            const music = document.getElementById('background-music');
+            
+            musicToggle.addEventListener('click', function() {
+                const isPlaying = musicToggle.getAttribute('data-playing') === 'true';
+                
+                if (isPlaying) {
+                    music.pause();
+                    musicToggle.innerHTML = '<i class="fas fa-play"></i>';
+                    musicToggle.setAttribute('data-playing', 'false');
+                } else {
+                    music.play().catch(e => {
+                        console.log('Play was prevented:', e);
+                        alert('برای پخش موسیقی، لطفاً ابتدا با صفحه تعامل کنید (مثلاً کلیک کنید)');
+                    });
+                    musicToggle.innerHTML = '<i class="fas fa-pause"></i>';
+                    musicToggle.setAttribute('data-playing', 'true');
+                }
+                
+                // Play click sound if enabled
+                playSound('click-sound');
+            });
+            
+            musicVolume.addEventListener('click', function() {
+                if (music.volume === 1) {
+                    music.volume = 0.3;
+                    musicVolume.innerHTML = '<i class="fas fa-volume-down"></i>';
+                } else if (music.volume === 0.3) {
+                    music.volume = 0;
+                    musicVolume.innerHTML = '<i class="fas fa-volume-mute"></i>';
+                } else {
+                    music.volume = 1;
+                    musicVolume.innerHTML = '<i class="fas fa-volume-up"></i>';
+                }
+                
+                // Play click sound if enabled
+                playSound('click-sound');
+            });
+        }
+
+        // End of reading functions
+        function printNovel() {
+            window.print();
+        }
+
+        function shareNovel() {
+            if (navigator.share) {
+                navigator.share({
+                    title: 'پیرمرد صدساله‌ای که از پنجره بیرون پرید و ناپدید شد',
+                    text: 'رمان کمدی-ماجراجویانه "پیرمرد صدساله" اثر یوناس یوناسن',
+                    url: window.location.href
+                })
+                .then(() => console.log('اشتراک‌گذاری موفقیت‌آمیز بود'))
+                .catch((error) => console.log('خطا در اشتراک‌گذاری', error));
+            } else {
+                alert('امکان اشتراک‌گذاری در این مرورگر وجود ندارد. لینک صفحه را کپی کنید: ' + window.location.href);
+            }
+        }
+
+        // Add font faces for Persian fonts
+        const fontStyle = document.createElement('style');
+        fontStyle.textContent = `
+            /* Using Vazirmatn from CDN */
+            @import url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css');
+        `;
+        document.head.appendChild(fontStyle);
+    </script>
+</body>
+</html>
